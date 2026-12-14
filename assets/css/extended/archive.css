@@ -1,0 +1,9 @@
+/* 归档页：隐藏计数上标，年份下加分隔线，月份作次要标签 */
+.archive-count { display: none; }
+.archive-year { margin-top: 32px; }
+.archive-year-header { margin: 0; padding-bottom: 10px; border-bottom: 1px solid var(--border); font-size: 1.5rem; }
+.archive-month { align-items: baseline; padding: 16px 0; }
+.archive-month-header { margin: 0; font-size: 0.95rem; font-weight: 500; color: var(--secondary); text-transform: capitalize; }
+.archive-entry { margin: 0 0 18px; }
+.archive-entry-title { font-family: Charter, "Iowan Old Style", "Source Serif 4", Cambria, Georgia, serif; font-size: 1.2rem; font-weight: 600; }
+.archive-meta { font-size: 0.85rem; }

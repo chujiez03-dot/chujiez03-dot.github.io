@@ -24,7 +24,7 @@ copyright = "© Glossator"
   ShowBreadCrumbs = true
   ShowPostNavLinks = true
   ShowCodeCopyButtons = true
-  ShowRssButtonInSectionTermList = true
+  ShowRssButtonInSectionTermList = false
   ShowFullTextinRSS = true
 
 [languages.en]
