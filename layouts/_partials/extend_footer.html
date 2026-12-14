@@ -1,0 +1,14 @@
+{{- if .IsPage }}
+<script>
+(() => {
+  const toc = document.querySelector('details.toc');
+  if (!toc) return;
+  const wide = window.matchMedia('(min-width: 1200px)');
+  const sync = () => { toc.open = wide.matches; };
+  wide.addEventListener('change', sync);
+  sync();
+  // 窄屏：点了条目后收起面板
+  toc.addEventListener('click', e => { if (!wide.matches && e.target.closest('a')) toc.open = false; });
+})();
+</script>
+{{- end }}
