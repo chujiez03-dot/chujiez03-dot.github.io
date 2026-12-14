@@ -4,4 +4,4 @@ ShowToc: false
 ShowReadingTime: false
 ---
 
-*Placeholder: write your introduction here.*
+I write as Glossator. This blog is about questions in law and moral philosophy, with occasional essays on my reading.

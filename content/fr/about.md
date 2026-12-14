@@ -4,4 +4,4 @@ ShowToc: false
 ShowReadingTime: false
 ---
 
-*Texte provisoire : présentez-vous ici.*
+Je signe Glossator. J’écris ici sur des questions de droit et de philosophie morale, et j’y publie aussi des notes de lecture.

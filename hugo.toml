@@ -6,6 +6,7 @@ theme = "PaperMod"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
+copyright = "© Glossator"
 
 [pagination]
   pagerSize = 10
@@ -15,6 +16,7 @@ enableRobotsTXT = true
 
 [params]
   env = "production"
+  author = "Glossator"
   defaultTheme = "auto"        # 跟随系统，页头可手动切换深色模式
   mainSections = ["posts"]
   ShowReadingTime = true

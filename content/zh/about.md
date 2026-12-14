@@ -4,4 +4,4 @@ ShowToc: false
 ShowReadingTime: false
 ---
 
-*占位文字：在这里写自我介绍。*
+我是 Glossator。这里写法律与道德哲学问题，也放一些阅读随笔。
