@@ -66,3 +66,6 @@ copyright = "© Glossator"
       { name = "标签", pageRef = "/tags", weight = 2 },
       { name = "关于", pageRef = "/about", weight = 3 },
     ]
+
+[markup.goldmark.extensions.extras.superscript]
+  enable = true

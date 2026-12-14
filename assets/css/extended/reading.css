@@ -2,3 +2,7 @@
 .post-content { line-height: 1.8; }
 :lang(zh) .post-content { line-height: 1.9; }
 .post-content .footnotes { font-size: 0.875em; color: var(--secondary); }
+/* 英文、法文长文：衬线字体 */
+.post-content:lang(en), .post-content:lang(fr) { font-family: Charter, "Iowan Old Style", "Source Serif 4", Cambria, Georgia, serif; font-size: 1.15rem; line-height: 1.75; hyphens: auto; }
+.post-content .footnotes { overflow-wrap: anywhere; }
+.post-content h4 { font-style: italic; }
