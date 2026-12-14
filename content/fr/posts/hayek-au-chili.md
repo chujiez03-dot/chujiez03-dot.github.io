@@ -1,6 +1,7 @@
 ---
 title: "Hayek au Chili"
 description: "Les usages paradoxaux d’une théorie de la limitation du pouvoir"
+summary: "Les usages paradoxaux d’une théorie de la limitation du pouvoir"
 date: 2026-12-14
 tags: []
 ShowToc: true
