@@ -1,0 +1,66 @@
+# 换域名时只需改这里（GitHub Actions 构建时会自动使用 Pages 的实际地址）
+baseURL = "https://chujiez03-dot.github.io/"
+title = "Marginalia"
+theme = "PaperMod"
+
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["html", "rss"]
+
+[params]
+  env = "production"
+  defaultTheme = "auto"        # 跟随系统，页头可手动切换深色模式
+  mainSections = ["posts"]
+  ShowReadingTime = true
+  ShowToc = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowRssButtonInSectionTermList = true
+  ShowFullTextinRSS = true
+
+[languages.en]
+  label = "English"
+  title = "Marginalia"
+  locale = "en-US"
+  weight = 1
+  contentDir = "content/en"
+  [languages.en.menus]
+    main = [
+      { name = "Archive", pageRef = "/archives", weight = 1 },
+      { name = "Tags", pageRef = "/tags", weight = 2 },
+      { name = "About", pageRef = "/about", weight = 3 },
+    ]
+
+[languages.fr]
+  label = "Français"
+  title = "En marge"
+  locale = "fr-FR"
+  weight = 2
+  contentDir = "content/fr"
+  [languages.fr.menus]
+    main = [
+      { name = "Archives", pageRef = "/archives", weight = 1 },
+      { name = "Étiquettes", pageRef = "/tags", weight = 2 },
+      { name = "À propos", pageRef = "/about", weight = 3 },
+    ]
+
+[languages.zh]
+  label = "中文"
+  title = "页边"
+  locale = "zh-CN"
+  weight = 3
+  contentDir = "content/zh"
+  hasCJKLanguage = true
+  [languages.zh.menus]
+    main = [
+      { name = "归档", pageRef = "/archives", weight = 1 },
+      { name = "标签", pageRef = "/tags", weight = 2 },
+      { name = "关于", pageRef = "/about", weight = 3 },
+    ]
