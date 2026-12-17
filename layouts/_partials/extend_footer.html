@@ -12,3 +12,43 @@
 })();
 </script>
 {{- end }}
+{{- if .IsPage }}
+<script>
+(() => {
+  const refs = document.querySelectorAll('a.footnote-ref');
+  if (!refs.length) return;
+  const touch = window.matchMedia('(hover: none)').matches;
+  const pop = document.createElement('div');
+  pop.className = 'fn-pop'; pop.setAttribute('role', 'tooltip'); pop.hidden = true;
+  document.body.appendChild(pop);
+  let timer, current;
+  const hide = () => { pop.hidden = true; current = null; };
+  const show = a => {
+    clearTimeout(timer);
+    const li = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+    if (!li) return;
+    const c = li.cloneNode(true);
+    c.querySelectorAll('.footnote-backref').forEach(x => x.remove());
+    c.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
+    pop.innerHTML = c.innerHTML; pop.hidden = false; current = a;
+    const r = a.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
+    const left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, innerWidth - w - 8));
+    const below = r.bottom + 8 + h <= innerHeight || r.top - 8 - h < 0;
+    pop.style.left = left + scrollX + 'px';
+    pop.style.top = (below ? r.bottom + 8 : r.top - 8 - h) + scrollY + 'px';
+  };
+  const later = () => { timer = setTimeout(hide, 200); };
+  refs.forEach(a => {
+    a.addEventListener('mouseenter', () => { if (!touch) show(a); });
+    a.addEventListener('mouseleave', later);
+    a.addEventListener('focus', () => show(a));
+    a.addEventListener('blur', later);
+    if (touch) a.addEventListener('click', e => { e.preventDefault(); current === a ? hide() : show(a); });
+  });
+  pop.addEventListener('mouseenter', () => clearTimeout(timer));
+  pop.addEventListener('mouseleave', later);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
+  document.addEventListener('click', e => { if (!pop.contains(e.target) && !e.target.closest('a.footnote-ref')) hide(); });
+})();
+</script>
+{{- end }}

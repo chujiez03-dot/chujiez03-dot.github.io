@@ -1,0 +1,9 @@
+/* 悬浮脚注 */
+.fn-pop { position: absolute; z-index: 30; width: max-content; max-width: min(420px, calc(100vw - 16px));
+  padding: 10px 14px; background: var(--entry); color: var(--content); border: 1px solid var(--border);
+  border-radius: var(--radius); box-shadow: 0 6px 24px rgba(0, 0, 0, .15);
+  font-size: 0.85rem; line-height: 1.55; overflow-wrap: anywhere; }
+.fn-pop[hidden] { display: none; }
+.fn-pop p { margin: 0; }
+.fn-pop p + p { margin-top: .5em; }
+@media print { .fn-pop { display: none; } }
